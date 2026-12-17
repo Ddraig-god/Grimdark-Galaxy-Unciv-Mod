@@ -1,0 +1,860 @@
+
+game.png
+size: 1952, 764
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+NationIcons/Imperium da Humanidade
+  rotate: false
+  xy: 8, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Capitulo Anjos de Aco
+  rotate: false
+  xy: 116, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Horda Ork
+  rotate: false
+  xy: 224, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Mundos Aeldari
+  rotate: false
+  xy: 332, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Dinastia Necron
+  rotate: false
+  xy: 440, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Enxame Tyranid
+  rotate: false
+  xy: 548, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Legioes do Caos
+  rotate: false
+  xy: 656, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Imperio Tau
+  rotate: false
+  xy: 764, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/Adeptus Mechanicus
+  rotate: false
+  xy: 872, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Guardas de Infantaria
+  rotate: false
+  xy: 980, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Infantaria de Choque
+  rotate: false
+  xy: 1088, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Infantaria Exterminadora
+  rotate: false
+  xy: 1196, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Psiquico de Batalha
+  rotate: false
+  xy: 1304, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Psiquico Supremo
+  rotate: false
+  xy: 1412, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Tanque de Batalha
+  rotate: false
+  xy: 1520, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Tanque Pesado
+  rotate: false
+  xy: 1628, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Tanque Superpesado
+  rotate: false
+  xy: 1736, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Andador de Guerra
+  rotate: false
+  xy: 1844, 8
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Cavaleiro Imperial
+  rotate: false
+  xy: 8, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Tita de Guerra
+  rotate: false
+  xy: 116, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Artilharia de Cerco
+  rotate: false
+  xy: 224, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Artilharia Orbital
+  rotate: false
+  xy: 332, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Antiaerea Movel Grimdark
+  rotate: false
+  xy: 440, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Batedor de Reconhecimento
+  rotate: false
+  xy: 548, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Medico de Campanha
+  rotate: false
+  xy: 656, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Corveta Hover Grimdark
+  rotate: false
+  xy: 764, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Fragata Hover Grimdark
+  rotate: false
+  xy: 872, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Cruzador Atmosferico Grimdark
+  rotate: false
+  xy: 980, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Transporte Hover Grimdark
+  rotate: false
+  xy: 1088, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Guarda Imperial de Elite
+  rotate: false
+  xy: 1196, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Space Marine
+  rotate: false
+  xy: 1304, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Exterminador Space Marine
+  rotate: false
+  xy: 1412, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Boyz Ork
+  rotate: false
+  xy: 1520, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Nob Ork
+  rotate: false
+  xy: 1628, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Guerreiro Aspecto Aeldari
+  rotate: false
+  xy: 1736, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Vidente de Guerra
+  rotate: false
+  xy: 1844, 116
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Guerreiro Necron
+  rotate: false
+  xy: 8, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Imortal Necron
+  rotate: false
+  xy: 116, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Hormagaunte Tyranid
+  rotate: false
+  xy: 224, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Genestealer Tyranid
+  rotate: false
+  xy: 332, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Carnifex Tyranid
+  rotate: false
+  xy: 440, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Marine do Caos
+  rotate: false
+  xy: 548, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Possuido do Caos
+  rotate: false
+  xy: 656, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Maquina Demonio
+  rotate: false
+  xy: 764, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Guerreiro do Fogo Tau
+  rotate: false
+  xy: 872, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Armadura de Batalha Tau
+  rotate: false
+  xy: 980, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Skitarii Mechanicus
+  rotate: false
+  xy: 1088, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Onagro Mechanicus
+  rotate: false
+  xy: 1196, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Torpedo Exterminatus
+  rotate: false
+  xy: 1304, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Mercado de Guerra
+  rotate: false
+  xy: 1412, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Casa de Credito Grimdark
+  rotate: false
+  xy: 1520, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Administracao Colonial Grimdark
+  rotate: false
+  xy: 1628, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Porto Comercial Grimdark
+  rotate: false
+  xy: 1736, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Mercado de Creditos Grimdark
+  rotate: false
+  xy: 1844, 224
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Casa de Credito Sandbox Grimdark
+  rotate: false
+  xy: 8, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Centro de Administracao Sandbox Grimdark
+  rotate: false
+  xy: 116, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Porto Comercial Sandbox Grimdark
+  rotate: false
+  xy: 224, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Observatorio Economico Sandbox Grimdark
+  rotate: false
+  xy: 332, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Quartel de Guerra
+  rotate: false
+  xy: 440, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Arsenal de Prometio
+  rotate: false
+  xy: 548, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Forja de Ceramita
+  rotate: false
+  xy: 656, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Templo Psiquico
+  rotate: false
+  xy: 764, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Fabrica de Tanques
+  rotate: false
+  xy: 872, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Muralha de Escudo
+  rotate: false
+  xy: 980, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Laboratorio do Warp
+  rotate: false
+  xy: 1088, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Poco de Biomassa
+  rotate: false
+  xy: 1196, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Camara de Mutacao
+  rotate: false
+  xy: 1304, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Cripta de Regeneracao
+  rotate: false
+  xy: 1412, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Plataforma Hover
+  rotate: false
+  xy: 1520, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Arsenal Exterminatus
+  rotate: false
+  xy: 1628, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Trono Dourado
+  rotate: false
+  xy: 1736, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Catedral do Imperador
+  rotate: false
+  xy: 1844, 332
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Forja-Mundo Primaria
+  rotate: false
+  xy: 8, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Portal Negro
+  rotate: false
+  xy: 116, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Bastiao Imperial
+  rotate: false
+  xy: 224, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Fortaleza Capitular
+  rotate: false
+  xy: 332, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Oficina de Sucata Ork
+  rotate: false
+  xy: 440, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Jardim de Ossos Aeldari
+  rotate: false
+  xy: 548, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Piramide de Ressurreicao
+  rotate: false
+  xy: 656, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Ninho de Incubacao
+  rotate: false
+  xy: 764, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Templo dos Deuses Sombrios
+  rotate: false
+  xy: 872, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Centro do Bem Maior
+  rotate: false
+  xy: 980, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Templo da Maquina
+  rotate: false
+  xy: 1088, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Doutrina da Guerra Eterna
+  rotate: false
+  xy: 1196, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Psiquicos de Batalha
+  rotate: false
+  xy: 1304, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Armas de Prometio
+  rotate: false
+  xy: 1412, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Blindagem de Ceramita
+  rotate: false
+  xy: 1520, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Engenharia de Forja
+  rotate: false
+  xy: 1628, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Tanques de Batalha
+  rotate: false
+  xy: 1736, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Armaduras de Exterminio
+  rotate: false
+  xy: 1844, 440
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Navegacao do Warp
+  rotate: false
+  xy: 8, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Biomassa e Enxame
+  rotate: false
+  xy: 116, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Artilharia de Cerco
+  rotate: false
+  xy: 224, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Andadores de Guerra
+  rotate: false
+  xy: 332, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Campos de Forca
+  rotate: false
+  xy: 440, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Exoarmaduras Pesadas
+  rotate: false
+  xy: 548, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Tecnologia Necrodermis
+  rotate: false
+  xy: 656, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Armas de Pulso Avancadas
+  rotate: false
+  xy: 764, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Mutacao Controlada
+  rotate: false
+  xy: 872, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Titas de Guerra
+  rotate: false
+  xy: 980, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Portais do Warp
+  rotate: false
+  xy: 1088, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Bioarmas do Enxame
+  rotate: false
+  xy: 1196, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Naves Hover de Assalto
+  rotate: false
+  xy: 1304, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Maquinas Demonio
+  rotate: false
+  xy: 1412, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Armas Exterminatus
+  rotate: false
+  xy: 1520, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Consciencia Coletiva
+  rotate: false
+  xy: 1628, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Apoteose Sombria
+  rotate: false
+  xy: 1736, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Prometio
+  rotate: false
+  xy: 1844, 548
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Adamantium
+  rotate: false
+  xy: 8, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Cristais Psiquicos
+  rotate: false
+  xy: 116, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Biomassa Viva
+  rotate: false
+  xy: 224, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ResourceIcons/Reliquias Antigas
+  rotate: false
+  xy: 332, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Furia Grimdark I
+  rotate: false
+  xy: 440, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Blindagem Sagrada
+  rotate: false
+  xy: 548, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Avanco Implacavel
+  rotate: false
+  xy: 656, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Regeneracao Viva
+  rotate: false
+  xy: 764, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Doutrina Grimdark
+  rotate: false
+  xy: 872, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Guerra Total
+  rotate: false
+  xy: 980, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Economia de Guerra
+  rotate: false
+  xy: 1088, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Fe Inabalavel
+  rotate: false
+  xy: 1196, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Mobilizacao Geral
+  rotate: false
+  xy: 1304, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+PolicyIcons/Doutrina Grimdark Complete
+  rotate: false
+  xy: 1412, 656
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1

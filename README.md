@@ -41,3 +41,14 @@ Jogar livre, com bônus visíveis desde o primeiro turno: cada cidade rende +20 
 - O mapa continua o do Unciv (terra e mar), sem terreno literal de espaço nem arte própria.
 - Mod de extensão sobre o ruleset base; fundar cidade continua com o Settler base.
 - Validado estruturalmente contra os dados oficiais Vanilla e Gods & Kings; o teste dentro do jogo é seu — se der erro, mande um print.
+
+
+## Ícones
+
+O mod tem 122 ícones originais desenhados por código (branco sobre fundo
+transparente, 100×100, no padrão do Unciv), cobrindo 9 facções, 40 unidades, 34 construções, 24 tecnologias, 5 recursos, 4 promoções e 6 políticas.
+Eles ficam em `Images/` (NationIcons, UnitIcons, BuildingIcons, TechIcons,
+ResourceIcons, UnitPromotionIcons e PolicyIcons) e empacotados no atlas
+`game.png` + `game.atlas` na raiz, que é o que o jogo carrega no Android.
+O script `tools/generate_icons.py` regenera tudo e o workflow do GitHub
+`.github/workflows/generate-icons.yml` roda ele a cada atualização dos JSONs.

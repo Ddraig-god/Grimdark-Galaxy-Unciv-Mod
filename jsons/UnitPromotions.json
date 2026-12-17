@@ -1,0 +1,64 @@
+[
+    {
+        "name": "Furia Grimdark I",
+        "uniques": [
+            "[+15]% Strength <when attacking>"
+        ],
+        "unitTypes": [
+            "Gunpowder",
+            "Melee",
+            "Armored",
+            "Siege",
+            "Ranged Gunpowder"
+        ],
+        "row": 1,
+        "column": 27
+    },
+    {
+        "name": "Blindagem Sagrada",
+        "uniques": [
+            "[+20]% Strength <when defending>"
+        ],
+        "unitTypes": [
+            "Gunpowder",
+            "Melee",
+            "Armored",
+            "Siege",
+            "Ranged Gunpowder"
+        ],
+        "row": 1,
+        "column": 28
+    },
+    {
+        "name": "Avanco Implacavel",
+        "uniques": [
+            "Can move after attacking"
+        ],
+        "unitTypes": [
+            "Gunpowder",
+            "Melee",
+            "Armored"
+        ],
+        "row": 2,
+        "column": 27,
+        "prerequisites": [
+            "Furia Grimdark I"
+        ]
+    },
+    {
+        "name": "Regeneracao Viva",
+        "uniques": [
+            "[+15] HP when healing"
+        ],
+        "unitTypes": [
+            "Gunpowder",
+            "Melee",
+            "Armored",
+            "Siege",
+            "Ranged Gunpowder",
+            "Scout"
+        ],
+        "row": 1,
+        "column": 29
+    }
+]

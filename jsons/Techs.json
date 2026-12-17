@@ -1,0 +1,252 @@
+[
+    {
+        "columnNumber": 6,
+        "era": "Renaissance era",
+        "techCost": 780,
+        "buildingCost": 200,
+        "wonderCost": 500,
+        "techs": [
+            {
+                "name": "Doutrina da Guerra Eterna",
+                "row": 5,
+                "prerequisites": [
+                    "Metal Casting"
+                ]
+            },
+            {
+                "name": "Psiquicos de Batalha",
+                "row": 7,
+                "prerequisites": [
+                    "Theology"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 7,
+        "era": "Renaissance era",
+        "techCost": 1150,
+        "buildingCost": 250,
+        "wonderCost": 625,
+        "techs": [
+            {
+                "name": "Armas de Prometio",
+                "row": 1,
+                "prerequisites": [
+                    "Doutrina da Guerra Eterna"
+                ]
+            },
+            {
+                "name": "Blindagem de Ceramita",
+                "row": 3,
+                "prerequisites": [
+                    "Doutrina da Guerra Eterna"
+                ]
+            },
+            {
+                "name": "Engenharia de Forja",
+                "row": 5,
+                "prerequisites": [
+                    "Psiquicos de Batalha"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 8,
+        "era": "Renaissance era",
+        "techCost": 1600,
+        "buildingCost": 300,
+        "wonderCost": 750,
+        "techs": [
+            {
+                "name": "Tanques de Batalha",
+                "row": 1,
+                "prerequisites": [
+                    "Armas de Prometio"
+                ]
+            },
+            {
+                "name": "Armaduras de Exterminio",
+                "row": 3,
+                "prerequisites": [
+                    "Blindagem de Ceramita"
+                ]
+            },
+            {
+                "name": "Navegacao do Warp",
+                "row": 5,
+                "prerequisites": [
+                    "Engenharia de Forja"
+                ]
+            },
+            {
+                "name": "Biomassa e Enxame",
+                "row": 7,
+                "prerequisites": [
+                    "Psiquicos de Batalha"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 9,
+        "era": "Industrial era",
+        "techCost": 2350,
+        "buildingCost": 360,
+        "wonderCost": 900,
+        "techs": [
+            {
+                "name": "Artilharia de Cerco",
+                "row": 1,
+                "prerequisites": [
+                    "Tanques de Batalha"
+                ]
+            },
+            {
+                "name": "Andadores de Guerra",
+                "row": 5,
+                "prerequisites": [
+                    "Armaduras de Exterminio"
+                ]
+            },
+            {
+                "name": "Campos de Forca",
+                "row": 8,
+                "prerequisites": [
+                    "Navegacao do Warp"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 10,
+        "era": "Industrial era",
+        "techCost": 3100,
+        "buildingCost": 400,
+        "wonderCost": 1000,
+        "techs": [
+            {
+                "name": "Exoarmaduras Pesadas",
+                "row": 1,
+                "prerequisites": [
+                    "Andadores de Guerra"
+                ]
+            },
+            {
+                "name": "Tecnologia Necrodermis",
+                "row": 5,
+                "prerequisites": [
+                    "Campos de Forca"
+                ]
+            },
+            {
+                "name": "Armas de Pulso Avancadas",
+                "row": 7,
+                "prerequisites": [
+                    "Artilharia de Cerco"
+                ]
+            },
+            {
+                "name": "Mutacao Controlada",
+                "row": 10,
+                "prerequisites": [
+                    "Biomassa e Enxame"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 11,
+        "era": "Industrial era",
+        "techCost": 4100,
+        "buildingCost": 450,
+        "wonderCost": 1125,
+        "techs": [
+            {
+                "name": "Titas de Guerra",
+                "row": 1,
+                "prerequisites": [
+                    "Exoarmaduras Pesadas"
+                ]
+            },
+            {
+                "name": "Portais do Warp",
+                "row": 7,
+                "prerequisites": [
+                    "Tecnologia Necrodermis"
+                ]
+            },
+            {
+                "name": "Bioarmas do Enxame",
+                "row": 9,
+                "prerequisites": [
+                    "Mutacao Controlada"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 12,
+        "era": "Modern era",
+        "techCost": 5100,
+        "buildingCost": 500,
+        "wonderCost": 1250,
+        "techs": [
+            {
+                "name": "Naves Hover de Assalto",
+                "row": 7,
+                "prerequisites": [
+                    "Titas de Guerra"
+                ]
+            },
+            {
+                "name": "Maquinas Demonio",
+                "row": 9,
+                "prerequisites": [
+                    "Portais do Warp"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 13,
+        "era": "Modern era",
+        "techCost": 6400,
+        "buildingCost": 550,
+        "wonderCost": 1375,
+        "techs": [
+            {
+                "name": "Armas Exterminatus",
+                "row": 1,
+                "prerequisites": [
+                    "Maquinas Demonio"
+                ]
+            },
+            {
+                "name": "Consciencia Coletiva",
+                "row": 3,
+                "prerequisites": [
+                    "Bioarmas do Enxame"
+                ]
+            }
+        ]
+    },
+    {
+        "columnNumber": 14,
+        "era": "Modern era",
+        "techCost": 7700,
+        "buildingCost": 600,
+        "wonderCost": 1500,
+        "techs": [
+            {
+                "name": "Apoteose Sombria",
+                "row": 1,
+                "prerequisites": [
+                    "Armas Exterminatus",
+                    "Consciencia Coletiva"
+                ]
+            }
+        ]
+    }
+]

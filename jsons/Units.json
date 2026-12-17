@@ -1,0 +1,603 @@
+[
+    {
+        "name": "Guardas de Infantaria",
+        "unitType": "Gunpowder",
+        "cost": 300,
+        "movement": 2,
+        "strength": 55,
+        "requiredTech": "Doutrina da Guerra Eterna",
+        "upgradesTo": "Infantaria de Choque",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Infantaria de Choque",
+        "unitType": "Gunpowder",
+        "cost": 450,
+        "movement": 2,
+        "strength": 75,
+        "requiredTech": "Armas de Prometio",
+        "uniques": [
+            "[+25]% Strength <when defending>"
+        ],
+        "upgradesTo": "Infantaria Exterminadora",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Infantaria Exterminadora",
+        "unitType": "Gunpowder",
+        "cost": 700,
+        "movement": 3,
+        "strength": 105,
+        "requiredTech": "Exoarmaduras Pesadas",
+        "uniques": [
+            "[+25]% Strength <when defending>",
+            "Can move after attacking"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Psiquico de Batalha",
+        "unitType": "Ranged Gunpowder",
+        "cost": 400,
+        "movement": 2,
+        "strength": 45,
+        "requiredTech": "Psiquicos de Batalha",
+        "rangedStrength": 70,
+        "range": 2,
+        "uniques": [
+            "[+33]% Strength <vs [Gunpowder] units>"
+        ],
+        "upgradesTo": "Psiquico Supremo",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Psiquico Supremo",
+        "unitType": "Ranged Gunpowder",
+        "cost": 750,
+        "movement": 3,
+        "strength": 70,
+        "requiredTech": "Campos de Forca",
+        "rangedStrength": 115,
+        "range": 3,
+        "uniques": [
+            "[+33]% Strength <vs [Gunpowder] units>",
+            "Indirect fire"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Tanque de Batalha",
+        "unitType": "Armored",
+        "cost": 550,
+        "movement": 4,
+        "strength": 90,
+        "requiredTech": "Tanques de Batalha",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "upgradesTo": "Tanque Pesado",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Tanque Pesado",
+        "unitType": "Armored",
+        "cost": 850,
+        "movement": 4,
+        "strength": 125,
+        "requiredTech": "Andadores de Guerra",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "upgradesTo": "Tanque Superpesado",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Tanque Superpesado",
+        "unitType": "Armored",
+        "cost": 1300,
+        "movement": 3,
+        "strength": 170,
+        "requiredTech": "Titas de Guerra",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[+33]% Strength <vs cities>"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Andador de Guerra",
+        "unitType": "Armored",
+        "cost": 800,
+        "movement": 3,
+        "strength": 115,
+        "requiredTech": "Andadores de Guerra",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "upgradesTo": "Cavaleiro Imperial",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Cavaleiro Imperial",
+        "unitType": "Armored",
+        "cost": 1200,
+        "movement": 4,
+        "strength": 160,
+        "requiredTech": "Exoarmaduras Pesadas",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[+50]% Strength <when attacking>"
+        ],
+        "upgradesTo": "Tita de Guerra",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Tita de Guerra",
+        "unitType": "Armored",
+        "cost": 2200,
+        "movement": 3,
+        "strength": 240,
+        "requiredTech": "Titas de Guerra",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[+33]% Strength <vs cities>"
+        ],
+        "requiredResource": "Adamantium",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Artilharia de Cerco",
+        "unitType": "Siege",
+        "cost": 600,
+        "movement": 2,
+        "strength": 50,
+        "requiredTech": "Artilharia de Cerco",
+        "rangedStrength": 105,
+        "range": 3,
+        "uniques": [
+            "[+200]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "[-1] Sight"
+        ],
+        "promotions": [
+            "Indirect Fire"
+        ],
+        "upgradesTo": "Artilharia Orbital",
+        "attackSound": "artillery"
+    },
+    {
+        "name": "Artilharia Orbital",
+        "unitType": "Siege",
+        "cost": 1000,
+        "movement": 3,
+        "strength": 70,
+        "requiredTech": "Armas de Pulso Avancadas",
+        "rangedStrength": 155,
+        "range": 4,
+        "uniques": [
+            "[+200]% Strength <vs cities> <when attacking>",
+            "No defensive terrain bonus",
+            "[-1] Sight"
+        ],
+        "promotions": [
+            "Indirect Fire"
+        ],
+        "attackSound": "artillery"
+    },
+    {
+        "name": "Antiaerea Movel Grimdark",
+        "unitType": "Gunpowder",
+        "cost": 500,
+        "movement": 3,
+        "strength": 70,
+        "requiredTech": "Campos de Forca",
+        "uniques": [
+            "[100]% chance to intercept air attacks",
+            "[+150]% Strength <vs [Air] units>"
+        ],
+        "interceptRange": 2,
+        "attackSound": "missile"
+    },
+    {
+        "name": "Batedor de Reconhecimento",
+        "unitType": "Scout",
+        "cost": 250,
+        "movement": 4,
+        "strength": 40,
+        "requiredTech": "Doutrina da Guerra Eterna",
+        "uniques": [
+            "Ignores terrain cost",
+            "[+2] Sight"
+        ],
+        "attackSound": "machinegun"
+    },
+    {
+        "name": "Medico de Campanha",
+        "unitType": "Gunpowder",
+        "cost": 350,
+        "movement": 3,
+        "strength": 45,
+        "requiredTech": "Doutrina da Guerra Eterna",
+        "uniques": [
+            "All adjacent units heal [+15] HP when healing"
+        ],
+        "attackSound": "shot"
+    },
+    {
+        "name": "Corveta Hover Grimdark",
+        "unitType": "Armored",
+        "cost": 650,
+        "movement": 6,
+        "strength": 95,
+        "requiredTech": "Naves Hover de Assalto",
+        "uniques": [
+            "May travel on Water tiles without embarking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "upgradesTo": "Fragata Hover Grimdark",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Fragata Hover Grimdark",
+        "unitType": "Armored",
+        "cost": 1000,
+        "movement": 6,
+        "strength": 120,
+        "requiredTech": "Naves Hover de Assalto",
+        "rangedStrength": 150,
+        "range": 3,
+        "uniques": [
+            "May travel on Water tiles without embarking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "upgradesTo": "Cruzador Atmosferico Grimdark",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Cruzador Atmosferico Grimdark",
+        "unitType": "Armored",
+        "cost": 1500,
+        "movement": 5,
+        "strength": 155,
+        "requiredTech": "Apoteose Sombria",
+        "rangedStrength": 200,
+        "range": 3,
+        "uniques": [
+            "May travel on Water tiles without embarking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[+33]% Strength <vs cities>"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Transporte Hover Grimdark",
+        "unitType": "Armored",
+        "cost": 700,
+        "movement": 6,
+        "strength": 70,
+        "requiredTech": "Naves Hover de Assalto",
+        "uniques": [
+            "May travel on Water tiles without embarking",
+            "All tiles cost 1 movement",
+            "Ignores Zone of Control",
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "Can carry [3] [All] units"
+        ],
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Guarda Imperial de Elite",
+        "unitType": "Gunpowder",
+        "cost": 380,
+        "movement": 2,
+        "strength": 70,
+        "requiredTech": "Doutrina da Guerra Eterna",
+        "uniques": [
+            "[+25]% Strength <when defending>"
+        ],
+        "uniqueTo": "Imperium da Humanidade",
+        "upgradesTo": "Infantaria de Choque",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Space Marine",
+        "unitType": "Gunpowder",
+        "cost": 650,
+        "movement": 3,
+        "strength": 110,
+        "requiredTech": "Armaduras de Exterminio",
+        "uniques": [
+            "[+25]% Strength <when defending>",
+            "Can move after attacking"
+        ],
+        "uniqueTo": "Capitulo Anjos de Aco",
+        "upgradesTo": "Exterminador Space Marine",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Exterminador Space Marine",
+        "unitType": "Gunpowder",
+        "cost": 1000,
+        "movement": 3,
+        "strength": 150,
+        "requiredTech": "Exoarmaduras Pesadas",
+        "uniques": [
+            "[+33]% Strength <when defending>",
+            "Can move after attacking"
+        ],
+        "uniqueTo": "Capitulo Anjos de Aco",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Boyz Ork",
+        "unitType": "Melee",
+        "cost": 180,
+        "movement": 3,
+        "strength": 50,
+        "requiredTech": "Doutrina da Guerra Eterna",
+        "uniques": [
+            "[-50]% maintenance costs",
+            "No movement cost to pillage"
+        ],
+        "uniqueTo": "Horda Ork",
+        "upgradesTo": "Nob Ork",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Nob Ork",
+        "unitType": "Melee",
+        "cost": 350,
+        "movement": 3,
+        "strength": 85,
+        "requiredTech": "Armas de Prometio",
+        "uniques": [
+            "[-50]% maintenance costs",
+            "[+50]% Strength <when attacking>"
+        ],
+        "uniqueTo": "Horda Ork",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Guerreiro Aspecto Aeldari",
+        "unitType": "Gunpowder",
+        "cost": 500,
+        "movement": 4,
+        "strength": 85,
+        "requiredTech": "Psiquicos de Batalha",
+        "uniques": [
+            "Ignores terrain cost",
+            "Can move after attacking"
+        ],
+        "uniqueTo": "Mundos Aeldari",
+        "upgradesTo": "Vidente de Guerra",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Vidente de Guerra",
+        "unitType": "Ranged Gunpowder",
+        "cost": 800,
+        "movement": 4,
+        "strength": 75,
+        "requiredTech": "Campos de Forca",
+        "rangedStrength": 125,
+        "range": 3,
+        "uniques": [
+            "Ignores terrain cost",
+            "[+33]% Strength <vs [Gunpowder] units>"
+        ],
+        "uniqueTo": "Mundos Aeldari",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Guerreiro Necron",
+        "unitType": "Gunpowder",
+        "cost": 450,
+        "movement": 2,
+        "strength": 80,
+        "requiredTech": "Tecnologia Necrodermis",
+        "uniques": [
+            "[+15] HP when healing",
+            "[+25]% Strength <when defending>"
+        ],
+        "uniqueTo": "Dinastia Necron",
+        "upgradesTo": "Imortal Necron",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Imortal Necron",
+        "unitType": "Gunpowder",
+        "cost": 750,
+        "movement": 2,
+        "strength": 120,
+        "requiredTech": "Tecnologia Necrodermis",
+        "uniques": [
+            "[+15] HP when healing",
+            "[+33]% Strength <when defending>"
+        ],
+        "uniqueTo": "Dinastia Necron",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Hormagaunte Tyranid",
+        "unitType": "Melee",
+        "cost": 170,
+        "movement": 4,
+        "strength": 48,
+        "requiredTech": "Biomassa e Enxame",
+        "uniques": [
+            "[-50]% maintenance costs",
+            "Ignores terrain cost"
+        ],
+        "uniqueTo": "Enxame Tyranid",
+        "upgradesTo": "Genestealer Tyranid",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Genestealer Tyranid",
+        "unitType": "Melee",
+        "cost": 420,
+        "movement": 4,
+        "strength": 95,
+        "requiredTech": "Mutacao Controlada",
+        "uniques": [
+            "Ignores terrain cost",
+            "[+50]% Strength <when attacking>"
+        ],
+        "uniqueTo": "Enxame Tyranid",
+        "upgradesTo": "Carnifex Tyranid",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Carnifex Tyranid",
+        "unitType": "Armored",
+        "cost": 950,
+        "movement": 3,
+        "strength": 165,
+        "requiredTech": "Bioarmas do Enxame",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[+33]% Strength <vs cities>"
+        ],
+        "uniqueTo": "Enxame Tyranid",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Marine do Caos",
+        "unitType": "Gunpowder",
+        "cost": 600,
+        "movement": 3,
+        "strength": 105,
+        "requiredTech": "Armaduras de Exterminio",
+        "uniques": [
+            "[+50]% Strength <when attacking>"
+        ],
+        "uniqueTo": "Legioes do Caos",
+        "upgradesTo": "Possuido do Caos",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Possuido do Caos",
+        "unitType": "Melee",
+        "cost": 850,
+        "movement": 4,
+        "strength": 140,
+        "requiredTech": "Portais do Warp",
+        "uniques": [
+            "Ignores terrain cost",
+            "[+50]% Strength <when attacking>"
+        ],
+        "uniqueTo": "Legioes do Caos",
+        "upgradesTo": "Maquina Demonio",
+        "attackSound": "nonmetalhit"
+    },
+    {
+        "name": "Maquina Demonio",
+        "unitType": "Armored",
+        "cost": 1400,
+        "movement": 4,
+        "strength": 190,
+        "requiredTech": "Maquinas Demonio",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "[+33]% Strength <vs cities>"
+        ],
+        "uniqueTo": "Legioes do Caos",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Guerreiro do Fogo Tau",
+        "unitType": "Ranged Gunpowder",
+        "cost": 450,
+        "movement": 3,
+        "strength": 60,
+        "requiredTech": "Armas de Pulso Avancadas",
+        "rangedStrength": 105,
+        "range": 3,
+        "uniques": [
+            "[+33]% Strength <when defending>"
+        ],
+        "uniqueTo": "Imperio Tau",
+        "upgradesTo": "Armadura de Batalha Tau",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Armadura de Batalha Tau",
+        "unitType": "Armored",
+        "cost": 900,
+        "movement": 5,
+        "strength": 110,
+        "requiredTech": "Armas de Pulso Avancadas",
+        "rangedStrength": 160,
+        "range": 3,
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus",
+            "Ignores terrain cost"
+        ],
+        "uniqueTo": "Imperio Tau",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Skitarii Mechanicus",
+        "unitType": "Gunpowder",
+        "cost": 420,
+        "movement": 3,
+        "strength": 78,
+        "requiredTech": "Engenharia de Forja",
+        "uniques": [
+            "[+25]% Strength <when defending>"
+        ],
+        "uniqueTo": "Adeptus Mechanicus",
+        "upgradesTo": "Onagro Mechanicus",
+        "attackSound": "shot"
+    },
+    {
+        "name": "Onagro Mechanicus",
+        "unitType": "Armored",
+        "cost": 900,
+        "movement": 4,
+        "strength": 140,
+        "requiredTech": "Andadores de Guerra",
+        "uniques": [
+            "Can move after attacking",
+            "No defensive terrain bonus"
+        ],
+        "uniqueTo": "Adeptus Mechanicus",
+        "attackSound": "tankshot"
+    },
+    {
+        "name": "Torpedo Exterminatus",
+        "unitType": "Missile",
+        "cost": 2500,
+        "movement": 2,
+        "strength": 1,
+        "requiredTech": "Armas Exterminatus",
+        "rangedStrength": 1,
+        "range": 12,
+        "uniques": [
+            "Nuclear weapon of Strength [2]",
+            "Blast radius [2]",
+            "Self-destructs when attacking",
+            "Consumes [1] [Prometio]"
+        ],
+        "attackSound": "nuke"
+    }
+]

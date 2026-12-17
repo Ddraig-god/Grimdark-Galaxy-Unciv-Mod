@@ -1,0 +1,75 @@
+[
+    {
+        "name": "Prometio",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Hill",
+            "Desert",
+            "Plains"
+        ],
+        "production": 2,
+        "gold": 1,
+        "improvement": "Mine",
+        "improvementStats": {
+            "production": 2
+        }
+    },
+    {
+        "name": "Adamantium",
+        "resourceType": "Strategic",
+        "terrainsCanBeFoundOn": [
+            "Mountain",
+            "Hill",
+            "Tundra"
+        ],
+        "production": 3,
+        "improvement": "Mine",
+        "improvementStats": {
+            "production": 3
+        }
+    },
+    {
+        "name": "Cristais Psiquicos",
+        "resourceType": "Luxury",
+        "terrainsCanBeFoundOn": [
+            "Jungle",
+            "Forest",
+            "Grassland"
+        ],
+        "science": 2,
+        "gold": 2,
+        "improvement": "Trading post",
+        "improvementStats": {
+            "science": 2
+        }
+    },
+    {
+        "name": "Biomassa Viva",
+        "resourceType": "Bonus",
+        "terrainsCanBeFoundOn": [
+            "Grassland",
+            "Jungle",
+            "Plains"
+        ],
+        "food": 3,
+        "improvement": "Farm",
+        "improvementStats": {
+            "food": 2
+        }
+    },
+    {
+        "name": "Reliquias Antigas",
+        "resourceType": "Luxury",
+        "terrainsCanBeFoundOn": [
+            "Desert",
+            "Tundra",
+            "Snow"
+        ],
+        "culture": 2,
+        "gold": 3,
+        "improvement": "Trading post",
+        "improvementStats": {
+            "gold": 2
+        }
+    }
+]

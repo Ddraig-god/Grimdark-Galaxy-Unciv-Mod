@@ -1,0 +1,380 @@
+[
+    {
+        "name": "Imperium da Humanidade",
+        "leaderName": "Lorde Comandante Aurelio Voss",
+        "preferredVictoryType": "Domination",
+        "startBias": [
+            "Avoid [Tundra]"
+        ],
+        "startIntroPart1": "O Imperium da Humanidade marcha sob bandeiras antigas e fe inabalavel, defendendo mundos sem conta contra a escuridao.",
+        "startIntroPart2": "Expanda, fortifique e sobreviva: nesta galaxia sombria, so ha guerra.",
+        "declaringWar": "Em nome da Humanidade, suas terras serao reclamadas.",
+        "attacked": "Voce atacou o Imperium. A resposta sera total.",
+        "defeated": "Nossas bandeiras caem, mas a fe permanece.",
+        "introduction": "O Imperium da Humanidade marcha sob bandeiras antigas e fe inabalavel, defendendo mundos sem conta contra a escuridao.",
+        "neutralHello": "Fale. O tempo e municao.",
+        "hateHello": "Fale rapido, antes que os canhoes falem.",
+        "tradeRequest": "Temos recursos e promessas para negociar.",
+        "outerColor": [
+            180,
+            30,
+            30
+        ],
+        "innerColor": [
+            240,
+            220,
+            180
+        ],
+        "uniqueName": "Muralha de Carne e Aco",
+        "uniques": [
+            "[+15]% Production when constructing [Gunpowder] units [in all cities]",
+            "[+1 Happiness] from every [Temple]"
+        ],
+        "cities": [
+            "Terra Sagrada",
+            "Nova Cadia",
+            "Porto Imperial",
+            "Bastiao Voss",
+            "Mundo Santuario",
+            "Fortaleza Cinza",
+            "Colonia Ferrum",
+            "Vigia do Veu"
+        ]
+    },
+    {
+        "name": "Capitulo Anjos de Aco",
+        "leaderName": "Mestre Capitular Cassian Thorne",
+        "preferredVictoryType": "Domination",
+        "startBias": [
+            "Hill"
+        ],
+        "startIntroPart1": "Um capitulo de guerreiros sobre-humanos guarda as fronteiras, poucos em numero e terriveis em batalha.",
+        "startIntroPart2": "Expanda, fortifique e sobreviva: nesta galaxia sombria, so ha guerra.",
+        "declaringWar": "O capitulo declarou sua sentenca.",
+        "attacked": "Atacar um anjo da morte e assinar a propria ruina.",
+        "defeated": "O capitulo recua para lamber as feridas. Voltaremos.",
+        "introduction": "Um capitulo de guerreiros sobre-humanos guarda as fronteiras, poucos em numero e terriveis em batalha.",
+        "neutralHello": "Fale. O tempo e municao.",
+        "hateHello": "Fale rapido, antes que os canhoes falem.",
+        "tradeRequest": "Temos recursos e promessas para negociar.",
+        "outerColor": [
+            40,
+            80,
+            160
+        ],
+        "innerColor": [
+            220,
+            220,
+            230
+        ],
+        "uniqueName": "Anjos da Morte",
+        "uniques": [
+            "[+15]% Production when constructing [Armored] units [in all cities]",
+            "[-15]% maintenance costs"
+        ],
+        "cities": [
+            "Fortaleza Capitular",
+            "Bastiao Thorne",
+            "Mundo Recruta",
+            "Cripta dos Heroes",
+            "Vigia Orbital",
+            "Porto de Aco",
+            "Santuario de Guerra",
+            "Posto Avancado"
+        ]
+    },
+    {
+        "name": "Horda Ork",
+        "leaderName": "Kaudilho Ghorzag",
+        "preferredVictoryType": "Domination",
+        "startBias": [
+            "Plains"
+        ],
+        "startIntroPart1": "A horda ork vive para lutar: quanto maior a briga, maior a festa, e a galaxia inteira e o campo de batalha.",
+        "startIntroPart2": "Expanda, fortifique e sobreviva: nesta galaxia sombria, so ha guerra.",
+        "declaringWar": "Waaagh! A gente vai te amassar!",
+        "attacked": "Voce comecou a briga? Otimo, a gente adora!",
+        "defeated": "A horda se espalha... mas sempre volta outra maior.",
+        "introduction": "A horda ork vive para lutar: quanto maior a briga, maior a festa, e a galaxia inteira e o campo de batalha.",
+        "neutralHello": "Fale. O tempo e municao.",
+        "hateHello": "Fale rapido, antes que os canhoes falem.",
+        "tradeRequest": "Temos recursos e promessas para negociar.",
+        "outerColor": [
+            40,
+            140,
+            40
+        ],
+        "innerColor": [
+            30,
+            30,
+            30
+        ],
+        "uniqueName": "Waaagh Eterno",
+        "uniques": [
+            "[+10]% growth [in all cities]",
+            "[+15]% Production when constructing [Melee] units [in all cities]"
+        ],
+        "cities": [
+            "Cidade Ork",
+            "Forte Ghorzag",
+            "Sucata Prime",
+            "Buraco de Guerra",
+            "Porto Barulhento",
+            "Mundo Grito",
+            "Fabrica de Lata",
+            "Acampamento Brutal"
+        ]
+    },
+    {
+        "name": "Mundos Aeldari",
+        "leaderName": "Vidente Ilyana",
+        "preferredVictoryType": "Cultural",
+        "startBias": [
+            "Forest"
+        ],
+        "startIntroPart1": "Os aeldari sao antigos, rapidos e psiquicos, guiados por visoes de futuros que lutam para evitar.",
+        "startIntroPart2": "Expanda, fortifique e sobreviva: nesta galaxia sombria, so ha guerra.",
+        "declaringWar": "Vimos sua queda em mil futuros. Escolhemos o mais rapido.",
+        "attacked": "Sua agressao ja estava prevista.",
+        "defeated": "Nosso povo se retira para os caminhos ocultos.",
+        "introduction": "Os aeldari sao antigos, rapidos e psiquicos, guiados por visoes de futuros que lutam para evitar.",
+        "neutralHello": "Fale. O tempo e municao.",
+        "hateHello": "Fale rapido, antes que os canhoes falem.",
+        "tradeRequest": "Temos recursos e promessas para negociar.",
+        "outerColor": [
+            120,
+            200,
+            220
+        ],
+        "innerColor": [
+            60,
+            40,
+            120
+        ],
+        "uniqueName": "Caminhos do Destino",
+        "uniques": [
+            "[+1 Science] from every [Library]",
+            "[+10]% [Culture] [in all cities]"
+        ],
+        "cities": [
+            "Mundo Nave Ilyana",
+            "Jardim Estelar",
+            "Portal Velado",
+            "Cidade Prisma",
+            "Bosque Antigo",
+            "Vigia do Destino",
+            "Porto Etereo",
+            "Santuario Silencioso"
+        ]
+    },
+    {
+        "name": "Dinastia Necron",
+        "leaderName": "Phaeron Khemet",
+        "preferredVictoryType": "Scientific",
+        "startBias": [
+            "Desert"
+        ],
+        "startIntroPart1": "Os necrons dormiram por eras em mundos tumulo e agora despertam, metal vivo e memoria de imperios extintos.",
+        "startIntroPart2": "Expanda, fortifique e sobreviva: nesta galaxia sombria, so ha guerra.",
+        "declaringWar": "Sua especie e um inseto sobre nossas tumbas.",
+        "attacked": "Despertar nossa ira foi seu ultimo erro.",
+        "defeated": "Voltaremos ao sono. E despertaremos de novo.",
+        "introduction": "Os necrons dormiram por eras em mundos tumulo e agora despertam, metal vivo e memoria de imperios extintos.",
+        "neutralHello": "Fale. O tempo e municao.",
+        "hateHello": "Fale rapido, antes que os canhoes falem.",
+        "tradeRequest": "Temos recursos e promessas para negociar.",
+        "outerColor": [
+            40,
+            200,
+            160
+        ],
+        "innerColor": [
+            20,
+            20,
+            30
+        ],
+        "uniqueName": "Legioes Eternas",
+        "uniques": [
+            "[+1 Science] from every [University]",
+            "[-10]% unhappiness from the number of cities"
+        ],
+        "cities": [
+            "Mundo Tumulo Khemet",
+            "Cripta Prime",
+            "Piramide Negra",
+            "Cidade Silenciosa",
+            "Forja Eterna",
+            "Vigia de Pedra",
+            "Porto dos Mortos",
+            "Trono Vazio"
+        ]
+    },
+    {
+        "name": "Enxame Tyranid",
+        "leaderName": "Mente Enxame",
+        "preferredVictoryType": "Domination",
+        "startBias": [
+            "Jungle"
+        ],
+        "startIntroPart1": "O enxame nao negocia nem recua: ele consome mundos inteiros para alimentar a proxima geracao de monstros.",
+        "startIntroPart2": "Expanda, fortifique e sobreviva: nesta galaxia sombria, so ha guerra.",
+        "declaringWar": "A fome chegou ao seu mundo.",
+        "attacked": "Atacar o enxame so o deixa com mais fome.",
+        "defeated": "O enxame se recolhe... para devorar outro mundo.",
+        "introduction": "O enxame nao negocia nem recua: ele consome mundos inteiros para alimentar a proxima geracao de monstros.",
+        "neutralHello": "Fale. O tempo e municao.",
+        "hateHello": "Fale rapido, antes que os canhoes falem.",
+        "tradeRequest": "Temos recursos e promessas para negociar.",
+        "outerColor": [
+            160,
+            60,
+            140
+        ],
+        "innerColor": [
+            240,
+            230,
+            200
+        ],
+        "uniqueName": "Fome Infinita",
+        "uniques": [
+            "[+15]% growth [in all cities]",
+            "[+1 Food] from every [Granary]"
+        ],
+        "cities": [
+            "Mundo Devorado",
+            "Ninho Prime",
+            "Poco de Biomassa",
+            "Cidade Casulo",
+            "Floresta Faminta",
+            "Porto Organico",
+            "Colmeia Viva",
+            "Terra Arrasada"
+        ]
+    },
+    {
+        "name": "Legioes do Caos",
+        "leaderName": "Lorde da Guerra Malachar",
+        "preferredVictoryType": "Domination",
+        "startBias": [
+            "Avoid [Snow]"
+        ],
+        "startIntroPart1": "As legioes do caos trocaram lealdade por poder sombrio, e cada vitoria alimenta deuses famintos.",
+        "startIntroPart2": "Expanda, fortifique e sobreviva: nesta galaxia sombria, so ha guerra.",
+        "declaringWar": "Os deuses sombrios exigem sua alma.",
+        "attacked": "Sua resistencia so torna o sacrificio mais doce.",
+        "defeated": "O veu se fecha... por enquanto.",
+        "introduction": "As legioes do caos trocaram lealdade por poder sombrio, e cada vitoria alimenta deuses famintos.",
+        "neutralHello": "Fale. O tempo e municao.",
+        "hateHello": "Fale rapido, antes que os canhoes falem.",
+        "tradeRequest": "Temos recursos e promessas para negociar.",
+        "outerColor": [
+            90,
+            20,
+            20
+        ],
+        "innerColor": [
+            20,
+            20,
+            20
+        ],
+        "uniqueName": "Dadivas Sombrias",
+        "uniques": [
+            "[+15]% Production when constructing [Melee] units [in all cities]",
+            "[+1 Faith] from every [Temple]"
+        ],
+        "cities": [
+            "Mundo Demoniaco",
+            "Fortaleza Malachar",
+            "Cidade Corrompida",
+            "Portal Negro",
+            "Templo do Veu",
+            "Porto Cinzento",
+            "Bastiao Profano",
+            "Terra Queimada"
+        ]
+    },
+    {
+        "name": "Imperio Tau",
+        "leaderName": "Comandante Lanca Clara",
+        "preferredVictoryType": "Scientific",
+        "startBias": [
+            "Coast"
+        ],
+        "startIntroPart1": "O imperio tau avanca com tecnologia, disciplina e uma ideia simples: todos servem ao Bem Maior.",
+        "startIntroPart2": "Expanda, fortifique e sobreviva: nesta galaxia sombria, so ha guerra.",
+        "declaringWar": "Recusar o Bem Maior tem consequencias.",
+        "attacked": "Nossa resposta sera precisa e inevitavel.",
+        "defeated": "Recuamos para recalcular. O Bem Maior permanece.",
+        "introduction": "O imperio tau avanca com tecnologia, disciplina e uma ideia simples: todos servem ao Bem Maior.",
+        "neutralHello": "Fale. O tempo e municao.",
+        "hateHello": "Fale rapido, antes que os canhoes falem.",
+        "tradeRequest": "Temos recursos e promessas para negociar.",
+        "outerColor": [
+            220,
+            140,
+            60
+        ],
+        "innerColor": [
+            240,
+            240,
+            240
+        ],
+        "uniqueName": "Bem Maior",
+        "uniques": [
+            "[+1 Science] from every [Observatory]",
+            "[+2 Gold] from each Trade Route"
+        ],
+        "cities": [
+            "Mundo Septo Prime",
+            "Cidade do Bem Maior",
+            "Porto Tau",
+            "Colonia Harmonia",
+            "Vigia da Fronteira",
+            "Centro de Castas",
+            "Planicie Clara",
+            "Estacao Orbital"
+        ]
+    },
+    {
+        "name": "Adeptus Mechanicus",
+        "leaderName": "Arquimagos Ferrum",
+        "preferredVictoryType": "Scientific",
+        "startBias": [
+            "Hill"
+        ],
+        "startIntroPart1": "Os sacerdotes da maquina guardam tecnologia antiga como reliquia e transformam mundos em forjas vivas.",
+        "startIntroPart2": "Expanda, fortifique e sobreviva: nesta galaxia sombria, so ha guerra.",
+        "declaringWar": "A maquina julgou voce obsoleto.",
+        "attacked": "Atacar uma forja e declarar guerra ao progresso.",
+        "defeated": "Os arquivos serao preservados. A forja renascera.",
+        "introduction": "Os sacerdotes da maquina guardam tecnologia antiga como reliquia e transformam mundos em forjas vivas.",
+        "neutralHello": "Fale. O tempo e municao.",
+        "hateHello": "Fale rapido, antes que os canhoes falem.",
+        "tradeRequest": "Temos recursos e promessas para negociar.",
+        "outerColor": [
+            160,
+            40,
+            40
+        ],
+        "innerColor": [
+            200,
+            180,
+            160
+        ],
+        "uniqueName": "Culto da Maquina",
+        "uniques": [
+            "[+1 Production] from every [Workshop]",
+            "[+10]% [Production] [in all cities]"
+        ],
+        "cities": [
+            "Mundo Forja Ferrum",
+            "Forja Prime",
+            "Cidade Engrenagem",
+            "Templo da Maquina",
+            "Porto Industrial",
+            "Mina Profunda",
+            "Reator Sagrado",
+            "Arquivo Tecnologico"
+        ]
+    }
+]

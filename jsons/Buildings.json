@@ -1,0 +1,396 @@
+[
+    {
+        "name": "Mercado de Guerra",
+        "cost": 120,
+        "maintenance": 1,
+        "requiredTech": "Currency",
+        "gold": 4,
+        "percentStatBonus": {
+            "gold": 25
+        },
+        "specialistSlots": {
+            "Merchant": 1
+        }
+    },
+    {
+        "name": "Casa de Credito Grimdark",
+        "cost": 150,
+        "maintenance": 1,
+        "requiredTech": "Banking",
+        "gold": 6,
+        "percentStatBonus": {
+            "gold": 25
+        },
+        "specialistSlots": {
+            "Merchant": 2
+        },
+        "requiredBuilding": "Mercado de Guerra"
+    },
+    {
+        "name": "Administracao Colonial Grimdark",
+        "cost": 140,
+        "maintenance": 1,
+        "requiredTech": "Mathematics",
+        "gold": 4,
+        "culture": 2,
+        "happiness": 2,
+        "production": 2
+    },
+    {
+        "name": "Porto Comercial Grimdark",
+        "cost": 160,
+        "maintenance": 1,
+        "requiredTech": "Compass",
+        "gold": 5,
+        "production": 2,
+        "uniques": [
+            "Connects trade routes over water",
+            "[+25]% [Gold] from Trade Routes",
+            "Must be next to [Coast]"
+        ]
+    },
+    {
+        "name": "Mercado de Creditos Grimdark",
+        "cost": 50,
+        "maintenance": 0,
+        "gold": 8,
+        "happiness": 1,
+        "percentStatBonus": {
+            "gold": 25
+        },
+        "specialistSlots": {
+            "Merchant": 1
+        },
+        "uniques": [
+            "Only available <on [Sandbox] difficulty> <for [Human player] Civilizations>"
+        ]
+    },
+    {
+        "name": "Casa de Credito Sandbox Grimdark",
+        "cost": 80,
+        "maintenance": 0,
+        "requiredTech": "Currency",
+        "gold": 12,
+        "percentStatBonus": {
+            "gold": 50
+        },
+        "specialistSlots": {
+            "Merchant": 2
+        },
+        "uniques": [
+            "Only available <on [Sandbox] difficulty> <for [Human player] Civilizations>"
+        ]
+    },
+    {
+        "name": "Centro de Administracao Sandbox Grimdark",
+        "cost": 90,
+        "maintenance": 0,
+        "requiredTech": "Mathematics",
+        "gold": 6,
+        "culture": 4,
+        "happiness": 4,
+        "production": 4,
+        "uniques": [
+            "Only available <on [Sandbox] difficulty> <for [Human player] Civilizations>"
+        ]
+    },
+    {
+        "name": "Porto Comercial Sandbox Grimdark",
+        "cost": 100,
+        "maintenance": 0,
+        "requiredTech": "Compass",
+        "gold": 10,
+        "production": 3,
+        "uniques": [
+            "Only available <on [Sandbox] difficulty> <for [Human player] Civilizations>",
+            "Connects trade routes over water",
+            "[+25]% [Gold] from Trade Routes"
+        ]
+    },
+    {
+        "name": "Observatorio Economico Sandbox Grimdark",
+        "cost": 120,
+        "maintenance": 0,
+        "requiredTech": "Astronomy",
+        "gold": 8,
+        "science": 8,
+        "production": 5,
+        "percentStatBonus": {
+            "science": 25
+        },
+        "uniques": [
+            "Only available <on [Sandbox] difficulty> <for [Human player] Civilizations>"
+        ]
+    },
+    {
+        "name": "Quartel de Guerra",
+        "cost": 200,
+        "maintenance": 1,
+        "requiredTech": "Doutrina da Guerra Eterna",
+        "uniques": [
+            "New [Military] units start with [15] XP [in this city]",
+            "Destroyed when the city is captured"
+        ]
+    },
+    {
+        "name": "Arsenal de Prometio",
+        "cost": 300,
+        "maintenance": 2,
+        "requiredTech": "Armas de Prometio",
+        "production": 3,
+        "uniques": [
+            "[+15]% Production when constructing [Gunpowder] units [in this city]"
+        ]
+    },
+    {
+        "name": "Forja de Ceramita",
+        "cost": 350,
+        "maintenance": 2,
+        "requiredTech": "Blindagem de Ceramita",
+        "production": 4,
+        "percentStatBonus": {
+            "production": 10
+        },
+        "specialistSlots": {
+            "Engineer": 1
+        }
+    },
+    {
+        "name": "Templo Psiquico",
+        "cost": 300,
+        "maintenance": 2,
+        "requiredTech": "Psiquicos de Batalha",
+        "faith": 4,
+        "science": 2
+    },
+    {
+        "name": "Fabrica de Tanques",
+        "cost": 450,
+        "maintenance": 3,
+        "requiredTech": "Tanques de Batalha",
+        "production": 5,
+        "uniques": [
+            "[+20]% Production when constructing [Armored] units [in this city]"
+        ]
+    },
+    {
+        "name": "Muralha de Escudo",
+        "cost": 400,
+        "maintenance": 2,
+        "requiredTech": "Campos de Forca",
+        "happiness": 2,
+        "uniques": [
+            "[+50]% Strength for cities <with a garrison> <when attacking>"
+        ]
+    },
+    {
+        "name": "Laboratorio do Warp",
+        "cost": 500,
+        "maintenance": 3,
+        "requiredTech": "Navegacao do Warp",
+        "science": 6,
+        "percentStatBonus": {
+            "science": 25
+        },
+        "specialistSlots": {
+            "Scientist": 2
+        }
+    },
+    {
+        "name": "Poco de Biomassa",
+        "cost": 350,
+        "maintenance": 1,
+        "requiredTech": "Biomassa e Enxame",
+        "food": 6,
+        "percentStatBonus": {
+            "food": 10
+        }
+    },
+    {
+        "name": "Camara de Mutacao",
+        "cost": 450,
+        "maintenance": 2,
+        "requiredTech": "Mutacao Controlada",
+        "food": 4,
+        "science": 4
+    },
+    {
+        "name": "Cripta de Regeneracao",
+        "cost": 500,
+        "maintenance": 2,
+        "requiredTech": "Tecnologia Necrodermis",
+        "science": 5,
+        "production": 3
+    },
+    {
+        "name": "Plataforma Hover",
+        "cost": 600,
+        "maintenance": 3,
+        "requiredTech": "Naves Hover de Assalto",
+        "production": 4,
+        "uniques": [
+            "[+25]% Production when constructing [Armored] units [in this city]"
+        ]
+    },
+    {
+        "name": "Arsenal Exterminatus",
+        "cost": 800,
+        "maintenance": 4,
+        "requiredTech": "Armas Exterminatus",
+        "uniques": [
+            "Enables nuclear weapon",
+            "Triggers a global alert upon completion",
+            "Cannot be hurried"
+        ],
+        "isNationalWonder": true
+    },
+    {
+        "name": "Trono Dourado",
+        "cost": 1200,
+        "maintenance": 0,
+        "requiredTech": "Apoteose Sombria",
+        "faith": 8,
+        "culture": 6,
+        "happiness": 6,
+        "uniques": [
+            "[+10]% [Faith] [in all cities]"
+        ],
+        "isWonder": true,
+        "greatPersonPoints": {
+            "Great Prophet": 2
+        }
+    },
+    {
+        "name": "Catedral do Imperador",
+        "cost": 900,
+        "maintenance": 0,
+        "requiredTech": "Doutrina da Guerra Eterna",
+        "faith": 6,
+        "culture": 4,
+        "happiness": 4,
+        "isWonder": true,
+        "greatPersonPoints": {
+            "Great Artist": 1
+        }
+    },
+    {
+        "name": "Forja-Mundo Primaria",
+        "cost": 1100,
+        "maintenance": 0,
+        "requiredTech": "Engenharia de Forja",
+        "production": 10,
+        "gold": 6,
+        "uniques": [
+            "[+10]% [Production] [in all cities]"
+        ],
+        "isWonder": true,
+        "greatPersonPoints": {
+            "Great Engineer": 2
+        }
+    },
+    {
+        "name": "Portal Negro",
+        "cost": 1100,
+        "maintenance": 0,
+        "requiredTech": "Portais do Warp",
+        "science": 8,
+        "faith": 4,
+        "isWonder": true,
+        "greatPersonPoints": {
+            "Great Scientist": 2
+        }
+    },
+    {
+        "name": "Bastiao Imperial",
+        "cost": 250,
+        "maintenance": 1,
+        "requiredTech": "Doutrina da Guerra Eterna",
+        "happiness": 3,
+        "faith": 2,
+        "uniques": [
+            "New [Military] units start with [15] XP [in this city]"
+        ],
+        "uniqueTo": "Imperium da Humanidade"
+    },
+    {
+        "name": "Fortaleza Capitular",
+        "cost": 350,
+        "maintenance": 1,
+        "requiredTech": "Armaduras de Exterminio",
+        "production": 3,
+        "happiness": 2,
+        "uniques": [
+            "New [Military] units start with [30] XP [in this city]"
+        ],
+        "uniqueTo": "Capitulo Anjos de Aco"
+    },
+    {
+        "name": "Oficina de Sucata Ork",
+        "cost": 200,
+        "maintenance": 1,
+        "requiredTech": "Armas de Prometio",
+        "production": 4,
+        "gold": 2,
+        "uniqueTo": "Horda Ork"
+    },
+    {
+        "name": "Jardim de Ossos Aeldari",
+        "cost": 300,
+        "maintenance": 1,
+        "requiredTech": "Psiquicos de Batalha",
+        "culture": 5,
+        "science": 3,
+        "uniqueTo": "Mundos Aeldari"
+    },
+    {
+        "name": "Piramide de Ressurreicao",
+        "cost": 400,
+        "maintenance": 1,
+        "requiredTech": "Tecnologia Necrodermis",
+        "science": 5,
+        "happiness": 2,
+        "uniqueTo": "Dinastia Necron"
+    },
+    {
+        "name": "Ninho de Incubacao",
+        "cost": 300,
+        "maintenance": 1,
+        "requiredTech": "Biomassa e Enxame",
+        "food": 8,
+        "uniques": [
+            "[+15]% growth [in this city]"
+        ],
+        "uniqueTo": "Enxame Tyranid"
+    },
+    {
+        "name": "Templo dos Deuses Sombrios",
+        "cost": 300,
+        "maintenance": 1,
+        "requiredTech": "Portais do Warp",
+        "faith": 6,
+        "culture": 2,
+        "uniqueTo": "Legioes do Caos"
+    },
+    {
+        "name": "Centro do Bem Maior",
+        "cost": 300,
+        "maintenance": 1,
+        "requiredTech": "Armas de Pulso Avancadas",
+        "science": 4,
+        "gold": 4,
+        "happiness": 2,
+        "uniqueTo": "Imperio Tau"
+    },
+    {
+        "name": "Templo da Maquina",
+        "cost": 300,
+        "maintenance": 1,
+        "requiredTech": "Engenharia de Forja",
+        "production": 4,
+        "science": 3,
+        "uniques": [
+            "[+15]% Production when constructing [Armored] units [in this city]"
+        ],
+        "uniqueTo": "Adeptus Mechanicus"
+    }
+]
